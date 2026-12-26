@@ -1,0 +1,60 @@
+{
+  "description": "Bộ mẫu mặc định G1-G5.",
+  "templates": [
+    {
+      "name": "G1 - Sơ đồ tuần tự",
+      "nodes": [
+        {"id": "S", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "P", "shape": "Quy trình"},
+        {"id": "E", "shape": "Bắt đầu/Kết thúc"}
+      ],
+      "edges": [["S", "P"], ["P", "E"]]
+    },
+    {
+      "name": "G2 - Sơ đồ phân nhánh",
+      "nodes": [
+        {"id": "S", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "D", "shape": "Quyết định"},
+        {"id": "P1", "shape": "Quy trình"},
+        {"id": "P2", "shape": "Quy trình"},
+        {"id": "E1", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "E2", "shape": "Bắt đầu/Kết thúc"}
+      ],
+      "edges": [["S", "D"], ["D", "P1"], ["D", "P2"], ["P1", "E1"], ["P2", "E2"]]
+    },
+    {
+      "name": "G3 - Sơ đồ hội tụ",
+      "nodes": [
+        {"id": "S1", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "S2", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "P1", "shape": "Quy trình"},
+        {"id": "P2", "shape": "Quy trình"},
+        {"id": "M", "shape": "Quy trình"},
+        {"id": "E", "shape": "Bắt đầu/Kết thúc"}
+      ],
+      "edges": [["S1", "P1"], ["S2", "P2"], ["P1", "M"], ["P2", "M"], ["M", "E"]]
+    },
+    {
+      "name": "G4 - Sơ đồ vòng lặp",
+      "nodes": [
+        {"id": "S", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "P", "shape": "Quy trình"},
+        {"id": "D", "shape": "Quyết định"},
+        {"id": "E", "shape": "Bắt đầu/Kết thúc"}
+      ],
+      "edges": [["S", "P"], ["P", "D"], ["D", "P"], ["D", "E"]]
+    },
+    {
+      "name": "G5 - Sơ đồ kết hợp",
+      "nodes": [
+        {"id": "S", "shape": "Bắt đầu/Kết thúc"},
+        {"id": "D", "shape": "Quyết định"},
+        {"id": "P1", "shape": "Quy trình"},
+        {"id": "P2", "shape": "Quy trình"},
+        {"id": "L", "shape": "Quyết định"},
+        {"id": "E", "shape": "Bắt đầu/Kết thúc"}
+      ],
+      "edges": [["S", "D"], ["D", "P1"], ["D", "P2"], ["P1", "L"], ["P2", "L"], ["L", "P1"], ["L", "E"]]
+    }
+  ]
+}

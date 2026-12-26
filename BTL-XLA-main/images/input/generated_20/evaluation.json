@@ -1,0 +1,14 @@
+{
+  "dataset": "D:\\AI\\BTL XLA\\images\\input\\generated_20",
+  "images": 20,
+  "component_precision": 0.8090909090909091,
+  "component_recall": 0.9368421052631579,
+  "component_f1": 0.8682926829268293,
+  "shape_accuracy_on_matched_components": 0.9775280898876404,
+  "edge_precision": 0.6984126984126984,
+  "edge_recall": 0.55,
+  "edge_f1": 0.6153846153846154,
+  "template_recognition_accuracy": 0.75,
+  "mean_processing_seconds": 0.7934793899999931,
+  "note": "Metrics are measured only on this synthetic dataset."
+}
